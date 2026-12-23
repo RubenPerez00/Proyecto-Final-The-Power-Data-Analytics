@@ -21,8 +21,9 @@ El proyecto completo se descarga en un único zip desde la sección [Releases](h
  
 ```
 ├── CSV/
-│   ├── datos_originales/        # dataset.csv, charts.csv (crudos)
-│   └── base_datos_final/        # music_clean.zip (dataset final)
+│   ├── dataset.csv              # Spotify (crudo)
+│   ├── charts.csv               # Billboard (crudo)
+│   └── music_clean.zip          # dataset final
 ├── NOTEBOOKS/
 │   ├── 01_carga_y_exploracion.ipynb
 │   ├── 02_union_y_limpieza.ipynb
