@@ -74,7 +74,7 @@ Cuadro de mando en Power BI con la tasa de entrada por género, el perfil de aud
 
 Por límites de tamaño de GitHub (25 MB por archivo), el archivo de Power BI (.pbix) no cabe en las carpetas del repositorio. Todo el proyecto, incluido el .pbix, se puede descargar en un único zip desde la sección de Releases:
 
-👉 [Proyecto.Final.zip (~131 MB)](https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/download/v1.0/Proyecto.Final.zip)
+👉 [Proyecto.Final.zip (~131 MB)]([https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/download/v1.0/Proyecto.Final.zip](https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/download/Proyecto_Final/Proyecto_final.pbix))
 
 Contiene:
 - El archivo de Power BI (`.pbix`)
