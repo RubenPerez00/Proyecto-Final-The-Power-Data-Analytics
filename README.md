@@ -6,15 +6,12 @@ Proyecto final del máster de Data Analyst (THE POWER). Análisis exploratorio c
  
 Averiguar si el perfil de audio, el género y la duración de una canción se asocian con que llegue al Billboard Hot 100, y cuánto tiempo permanece en la lista.
  
-## 📂 Fuentes de datos
- 
-| Fuente | Contenido | Enlace |
-|---|---|---|
-| Spotify Tracks Dataset (`dataset.csv`) | ~114.000 pistas con variables de audio, popularidad y género | Kaggle (añadir enlace y licencia) |
-| Billboard Hot 100 (`charts.csv`) | Apariciones semanales en la lista (1958–2021) | Kaggle (añadir enlace y licencia) |
- 
-No comparten identificador, así que el cruce se hace por **título y artista normalizados** (primero artista completo, después primer artista). Solo ~10 % de las canciones del Billboard (2.971 de 29.681) se encuentran en el muestreo de Spotify.
- 
+ ## 🗃️ Fuentes de datos
+
+| Spotify Tracks Dataset (`dataset.csv`) | ~114.000 pistas con variables de audio, popularidad y género | [Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) |
+| Billboard Hot 100 (`charts.csv`) | Apariciones semanales en la lista (1958–2021) | [Kaggle](https://www.kaggle.com/datasets/dhruvildave/billboard-the-hot-100-songs) |
+
+
 ## 🗂️ Estructura del proyecto
 
 El proyecto completo se descarga en un único zip desde la sección [Releases](https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/tag/v1.0). Al descomprimirlo, esta es la estructura:
@@ -30,10 +27,10 @@ El proyecto completo se descarga en un único zip desde la sección [Releases](h
 │   └── 03_analisis_y_graficos.ipynb
 ├── DASHBOARD/
 │   ├── Dashboard.png
-│   └──  Proyecto_final.pbix     #subido al release por limite de tamaño.
+│   └──  Proyecto_final.pbix     # subido al release por limite de tamaño.
 ├── INFORME/
 │   └── Informe_analisis_musica_billboard.pdf
-└── README.md
+├── README.md
 └── requirements.txt
 ```
  
@@ -67,7 +64,7 @@ Limpieza principal: eliminación de duplicados (filas exactas y `track_id` repet
 ## 📊 Dashboard
 
 Cuadro de mando en Power BI con la tasa de entrada por género, el perfil de audio, la duración y el ranking de canciones y artistas.
-Dashboard (/DASHBOARD/Dasboard.png)
+![Dashboard](DASHBOARD/Dashboard.png)
 
 ## 📥 Descarga del proyecto completo
 
@@ -85,11 +82,6 @@ Contiene:
 ## 🚀 Próximos pasos
  
 Ampliar el cruce con más fuentes, usar la popularidad en la fecha de entrada y modelar la probabilidad de entrada con regresión logística.
-
-## 🗃️ Fuentes de datos
-
-| Spotify Tracks Dataset (`dataset.csv`) | ~114.000 pistas con variables de audio, popularidad y género | [Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) |
-| Billboard Hot 100 (`charts.csv`) | Apariciones semanales en la lista (1958–2021) | [Kaggle](https://www.kaggle.com/datasets/dhruvildave/billboard-the-hot-100-songs) |
 
 ## 👤 Autor
  
