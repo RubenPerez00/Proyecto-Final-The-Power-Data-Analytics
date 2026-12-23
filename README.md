@@ -27,7 +27,7 @@ No comparten identificador, así que el cruce se hace por **título y artista no
 │   └── 03_analisis_y_graficos.ipynb
 ├── DASHBOARD/
 │   ├── Proyecto_final.pbix
-|   └── capturas/
+|   └── capturas/                 # capturas del dashboard (el .pbix va en el zip de Releases)
 ├── INFORME/
 │   └── Informe_analisis_musica_billboard.pdf
 └── README.md
@@ -61,15 +61,32 @@ Limpieza principal: eliminación de duplicados (filas exactas y `track_id` repet
 - Se comparan canciones con distinta antigüedad.
  
 ## 📊 Dashboard
- 
-Cuadro de mando en Power BI (`Proyecto_final.pbix`) con tasa de entrada por género, perfil de audio, duración y ranking de canciones y artistas.
- 
-![Dashboard](DASHBOARD/capturas/Dashboard.png)
+
+Cuadro de mando en Power BI con la tasa de entrada por género, el perfil de audio, la duración y el ranking de canciones y artistas.
+
+![Dashboard](DASHBOARD/capturas/dashboard.png)
+
+## 📥 Descarga del proyecto completo
+
+Por límites de tamaño de GitHub (25 MB por archivo), el archivo de Power BI (.pbix) no cabe en las carpetas del repositorio. Todo el proyecto, incluido el .pbix, se puede descargar en un único zip desde la sección de Releases:
+
+👉 [Proyecto.Final.zip (~131 MB)](https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/download/v1.0/Proyecto.Final.zip)
+
+Contiene:
+- Los datasets originales y el dataset final (`music_clean`)
+- Los notebooks (01, 02 y 03)
+- El informe en PDF
+- El archivo de Power BI (`.pbix`)
  
  
 ## 🚀 Próximos pasos
  
 Ampliar el cruce con más fuentes, usar la popularidad en la fecha de entrada y modelar la probabilidad de entrada con regresión logística.
+
+## 🗃️ Fuentes de datos
+
+https://www.kaggle.com/datasets/dhruvildave/billboard-the-hot-100-songs
+https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset
 
 ## 👤 Autor
  
