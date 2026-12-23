@@ -77,9 +77,6 @@ Por límites de tamaño de GitHub (25 MB por archivo), el archivo de Power BI (.
 👉 [Proyecto.Final.zip (~131 MB)](https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/download/v1.0/Proyecto.Final.zip)
 
 Contiene:
-- Los datasets originales y el dataset final (`music_clean`)
-- Los notebooks (01, 02 y 03)
-- El informe en PDF
 - El archivo de Power BI (`.pbix`)
  
  
