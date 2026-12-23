@@ -70,7 +70,7 @@ Cuadro de mando en Power BI (`Proyecto_final.pbix`) con tasa de entrada por gén
 ## 🚀 Próximos pasos
  
 Ampliar el cruce con más fuentes, usar la popularidad en la fecha de entrada y modelar la probabilidad de entrada con regresión logística.
- 
+
 ## 👤 Autor
  
 Rubén Pérez Fernández
