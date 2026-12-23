@@ -1,24 +1,76 @@
-# Proyecto-Final-Data-Analytics
-# Análisis del éxito musical en Billboard y su perfil de audio
-
-Proyecto final de análisis de datos con Python y Power BI, cruzando un catálogo de Spotify con el histórico del Billboard Hot 100 (agosto de 1958 a noviembre de 2021).
-
-## Estructura del proyecto
-
-- `01_carga y exploración.ipynb`: revisión inicial de `charts.csv` (330.087 filas) y `dataset.csv` (114.000 filas), nulos, duplicados y rangos.
-- `02_union_y_limpieza.ipynb`: normalización de textos, deduplicación, cruce en dos pasos y exportación de `music_clean.csv` (124.969 filas × 35 columnas).
-- `03_analisis_y_graficos.ipynb`: análisis descriptivo, comparativas, duraciones, Top 10 de géneros y rankings de permanencia.
-- `Informe_analisis_musica_billboard.pdf`: informe técnico con los resultados principales, limitaciones y recomendaciones.
-- `Proyecto_final`: Dashboard de Power BI con vista interactiva por año, mes y género sobre el mismo dataset.
-
-## Dos niveles de detalle en `music_clean.csv`
-
-- **Canción única (`77.368` pistas):** para comparar perfiles de audio y calcular la tasa de entrada en Billboard (`2.971` canciones, `3,84 %`).
-- **Aparición semanal (`50.572` filas):** para rankings de permanencia y evolución temporal.
-
-## Hallazgos principales
-
-- Las canciones en lista muestran mayor popularidad actual (mediana `66` vs. `35`, como foto del momento de descarga), mayor valencia (`0,558` vs. `0,444`) y menor nivel acústico (`0,111` vs. `0,202`).
-- El `90,2 %` de las pistas en Billboard dura entre 2 y 4:59, con los mejores porcentajes en los tramos de 3 y 4 minutos.
-- En el notebook, el Top 10 de géneros mide **tasa de entrada** para compensar el muestreo por género de Spotify (`dance` `51,4 %`, `rock` `40,0 %`, `country` `28,3 %`). En Power BI, el gráfico de anillo mide **cuota de semanas-canción acumuladas**, con rotación por décadas (de *disco*/*rock* en los 70 y *synth-pop*/*rock* en los 80 a *hardcore*/*grunge*/*metal* en los 90–2000 y un giro hacia *pop* y *dance* a partir de 2010).
-- Hay una tendencia de canciones navideñas que se sitúan en la parte más alta de la lista cuando entramos en el mes de diciembre.
+# 🎵 ¿Qué tienen en común las canciones que llegan al Billboard Hot 100?
+ 
+Proyecto final del máster de Data Analyst (THE POWER). Análisis exploratorio con **Python (pandas, matplotlib)** y un cuadro de mando en **Power BI**, cruzando dos fuentes independientes: el catálogo de Spotify y el histórico semanal del Billboard Hot 100.
+ 
+## 🎯 Objetivo
+ 
+Averiguar si el perfil de audio, el género y la duración de una canción se asocian con que llegue al Billboard Hot 100, y cuánto tiempo permanece en la lista.
+ 
+## 📂 Fuentes de datos
+ 
+| Fuente | Contenido | Enlace |
+|---|---|---|
+| Spotify Tracks Dataset (`dataset.csv`) | ~114.000 pistas con variables de audio, popularidad y género | Kaggle (añadir enlace y licencia) |
+| Billboard Hot 100 (`charts.csv`) | Apariciones semanales en la lista (1958–2021) | Kaggle (añadir enlace y licencia) |
+ 
+No comparten identificador, así que el cruce se hace por **título y artista normalizados** (primero artista completo, después primer artista). Solo ~10 % de las canciones del Billboard (2.971 de 29.681) se encuentran en el muestreo de Spotify.
+ 
+## 🗂️ Estructura del repositorio
+ 
+```
+├── CSV/
+│   ├── datos_originales/        # dataset.csv, charts.csv (crudos)
+│   └── base_datos_final/        # music_clean.zip (dataset final)
+├── NOTEBOOKS/
+│   ├── 01_carga_y_exploracion.ipynb
+│   ├── 02_union_y_limpieza.ipynb
+│   └── 03_analisis_y_graficos.ipynb
+├── DASHBOARD/
+│   ├── Proyecto_final.pbix
+|   └── capturas/
+├── INFORME/
+│   └── Informe_analisis_musica_billboard.pdf
+└── README.md
+```
+ 
+## 🧹 Dataset final
+ 
+`music_clean`: **124.969 filas × 35 columnas**, 77.368 canciones únicas. Pesa unos 31,5 MB, por encima del límite de 25 MB de GitHub web, por lo que se sube **comprimido (`music_clean.zip`, ~9 MB)**; `pd.read_csv("music_clean.zip")` lo lee directamente.
+ 
+Limpieza principal: eliminación de duplicados (filas exactas y `track_id` repetidos), normalización de textos, cruce en dos pasadas y variable `en_billboard`.
+ 
+**Granularidad:** una fila del cruce es una aparición semanal; para hablar de canciones se usa `track_id`.
+ 
+## 🔎 Hallazgos principales
+ 
+- **Tasa de entrada:** solo el 3,84 % de las canciones del catálogo (2.971 de 77.368) llegó al Billboard.
+- **Popularidad:** es la variable con mayor diferencia (mediana 66 frente a 35), pero mide popularidad *actual*, no la que tenía al entrar en la lista.
+- **Perfil de audio:** las que entran son más positivas (valence), menos acústicas y menos instrumentales. El tempo apenas varía.
+- **Género:** las tasas de entrada más altas son dance (51 %), rock (40 %) y country (28 %); 31 de los 114 géneros no tienen ninguna canción en Billboard.
+- **Duración:** el 90 % de las canciones de Billboard dura entre 2 y 4:59 minutos; el tramo de 3–4 minutos tiene la mejor tasa de entrada (~5 %).
+- **Permanencia:** Blinding Lights (The Weeknd) lidera con 90 semanas en lista; The Beatles es el artista con más apariciones semanales (444).
+- **Géneros por década (por apariciones semanales):** años 70 disco (25 %); 80 synth-pop (26 %) y disco (20 %); 90 hardcore (12 %) y grunge (11 %); 2000 grunge (18 %) y metal (13 %); 2010 dance (19 %); 2020 pop (26 %). Las etiquetas de género de Spotify son amplias (p. ej. Nickelback aparece como grunge).
+- **Navidad:** no hay evidencia de un efecto estacional fuerte: las canciones navideñas son el 2,4 % de las apariciones de diciembre y solo hay 6 apariciones en el top 10 en diciembre, todas en 2019 y 2020.
+ 
+## ⚠️ Limitaciones
+ 
+- Solo se analiza la parte del Billboard que aparece en Spotify (~10 %).
+- Spotify está muestreado (~1.000 pistas por género): el número de canciones por género refleja la construcción del dataset, no el mercado.
+- La popularidad es la actual, no la histórica.
+- Los resultados muestran asociaciones, no causalidad.
+- Se comparan canciones con distinta antigüedad.
+ 
+## 📊 Dashboard
+ 
+Cuadro de mando en Power BI (`Proyecto_final.pbix`) con tasa de entrada por género, perfil de audio, duración y ranking de canciones y artistas.
+ 
+![Dashboard](DASHBOARD/capturas/Dashboard.png)
+ 
+ 
+## 🚀 Próximos pasos
+ 
+Ampliar el cruce con más fuentes, usar la popularidad en la fecha de entrada y modelar la probabilidad de entrada con regresión logística.
+ 
+## 👤 Autor
+ 
+Rubén Pérez Fernández
