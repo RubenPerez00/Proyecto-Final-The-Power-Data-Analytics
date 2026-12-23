@@ -30,10 +30,11 @@ El proyecto completo se descarga en un único zip desde la sección [Releases](h
 │   └── 03_analisis_y_graficos.ipynb
 ├── DASHBOARD/
 │   ├── Dashboard.png
-│   └──  Proyecto_final.pbix     # subido al release por limite de tamaño.
+│   └── Proyecto_final.pbix     # subido al release por límite de tamaño.
 ├── INFORME/
 │   └── Informe_analisis_musica_billboard.pdf
 ├── README.md
+|
 └── requirements.txt
 ```
  
