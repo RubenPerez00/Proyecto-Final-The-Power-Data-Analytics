@@ -5,12 +5,15 @@ Proyecto final del máster de Data Analyst (THE POWER). Análisis exploratorio c
 ## 🎯 Objetivo
  
 Averiguar si el perfil de audio, el género y la duración de una canción se asocian con que llegue al Billboard Hot 100, y cuánto tiempo permanece en la lista.
- 
- ## 🗃️ Fuentes de datos
 
+## 🗃️ Fuentes de datos
+
+| Fuente | Contenido | Enlace |
+|---|---|---|
 | Spotify Tracks Dataset (`dataset.csv`) | ~114.000 pistas con variables de audio, popularidad y género | [Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) |
 | Billboard Hot 100 (`charts.csv`) | Apariciones semanales en la lista (1958–2021) | [Kaggle](https://www.kaggle.com/datasets/dhruvildave/billboard-the-hot-100-songs) |
 
+No comparten identificador, así que el cruce se hace por **título y artista normalizados** (primero artista completo, después primer artista). Solo ~10 % de las canciones del Billboard (2.971 de 29.681) se encuentran en el muestreo de Spotify.
 
 ## 🗂️ Estructura del proyecto
 
