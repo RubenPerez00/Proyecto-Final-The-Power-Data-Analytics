@@ -16,8 +16,6 @@ Averiguar si el perfil de audio, el género y la duración de una canción se as
 No comparten identificador, así que el cruce se hace por **título y artista normalizados** (primero artista completo, después primer artista). Solo ~10 % de las canciones del Billboard (2.971 de 29.681) se encuentran en el muestreo de Spotify.
 
 ## 🗂️ Estructura del proyecto
-
-El proyecto completo se descarga en un único zip desde la sección [Releases](https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/tag/v1.0). Al descomprimirlo, esta es la estructura:
  
 ```
 ├── CSV/
@@ -70,14 +68,13 @@ Limpieza principal: eliminación de duplicados (filas exactas y `track_id` repet
 Cuadro de mando en Power BI con la tasa de entrada por género, el perfil de audio, la duración y el ranking de canciones y artistas.
 ![Dashboard](DASHBOARD/Dashboard.png)
 
-## 📥 Descarga del proyecto completo
+## 📥 Archivo de Power BI
 
-Por límites de tamaño de GitHub (25 MB por archivo), el archivo de Power BI (.pbix) no cabe en las carpetas del repositorio. Todo el proyecto, incluido el .pbix, se puede descargar en un único zip desde la sección de Releases:
+Por el límite de 25 MB por archivo de GitHub, el archivo de Power BI (`Proyecto_final.pbix`, ~107 MB) está en la sección de Releases:
 
-👉 [Proyecto.Final.zip (~131 MB)]([https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/download/v1.0/Proyecto.Final.zip](https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/download/Proyecto_Final/Proyecto_final.pbix))
+👉 [Descargar Proyecto_final.pbix](https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/download/Proyecto_Final/Proyecto_final.pbix)
 
-Contiene:
-- El archivo de Power BI (`.pbix`)
+El resto del proyecto (datasets, notebooks e informe) está en las carpetas de este repositorio.
  
  
 ## 🚀 Próximos pasos
