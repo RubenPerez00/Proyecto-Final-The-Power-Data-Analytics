@@ -81,6 +81,15 @@ El resto del proyecto (datasets, notebooks e informe) está en las carpetas de e
  
 Ampliar el cruce con más fuentes, usar la popularidad en la fecha de entrada y modelar la probabilidad de entrada con regresión logística.
 
+## 🧩 Dificultades del proyecto
+
+Este proyecto me ha costado bastante, sobre todo por dos motivos:
+
+- **Encontrar dos datasets que se pudieran combinar.** No fue fácil dar con dos fuentes que compartieran algo con lo que unirlas. Al final elegí Spotify y el Billboard Hot 100, pero me di cuenta de que muchas canciones no se solapan: solo se pudo analizar alrededor de un 10 % de las canciones del Billboard (2.971 de 29.681), porque el catálogo de Spotify es una muestra y no incluye todas.
+- **Problemas al hacer el merge.** Como no hay un identificador común, la unión se hace por título y artista, y al principio no tuve en cuenta las colaboraciones. Todas las canciones con un "feat." o algo parecido en el artista se quedaban fuera si no coincidían exactamente con el nombre del artista original. Lo resolví normalizando los textos y haciendo la unión en dos pasadas: primero por el artista completo y después por el primer artista.
+
+Aun así, el resultado cumple el objetivo, aunque las conclusiones se refieren solo a esa parte de las canciones que sí se pudieron emparejar.
+
 ## 👤 Autor
  
 Rubén Pérez Fernández
