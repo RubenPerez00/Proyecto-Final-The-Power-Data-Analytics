@@ -16,6 +16,8 @@ Averiguar si el perfil de audio, el género y la duración de una canción se as
 No comparten identificador, así que el cruce se hace por **título y artista normalizados** (primero artista completo, después primer artista). Solo ~10 % de las canciones del Billboard (2.971 de 29.681) se encuentran en el muestreo de Spotify.
  
 ## 🗂️ Estructura del repositorio
+
+Más abajo incluyo un release para descargar todo.
  
 ```
 ├── CSV/
@@ -31,6 +33,7 @@ No comparten identificador, así que el cruce se hace por **título y artista no
 ├── INFORME/
 │   └── Informe_analisis_musica_billboard.pdf
 └── README.md
+└── requirements.txt
 ```
  
 ## 🧹 Dataset final
