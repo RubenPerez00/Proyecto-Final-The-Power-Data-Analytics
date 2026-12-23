@@ -32,7 +32,6 @@ No comparten identificador, así que el cruce se hace por **título y artista no
 ├── INFORME/
 │   └── Informe_analisis_musica_billboard.pdf
 ├── README.md
-|
 └── requirements.txt
 ```
  
@@ -66,6 +65,7 @@ Limpieza principal: eliminación de duplicados (filas exactas y `track_id` repet
 ## 📊 Dashboard
 
 Cuadro de mando en Power BI con la tasa de entrada por género, el perfil de audio, la duración y el ranking de canciones y artistas.
+
 ![Dashboard](DASHBOARD/Dashboard.png)
 
 ## 📥 Archivo de Power BI
