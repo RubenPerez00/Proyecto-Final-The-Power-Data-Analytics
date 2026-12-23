@@ -29,7 +29,8 @@ El proyecto completo se descarga en un único zip desde la sección [Releases](h
 │   ├── 02_union_y_limpieza.ipynb
 │   └── 03_analisis_y_graficos.ipynb
 ├── DASHBOARD/
-│    └──  Proyecto_final.pbix     #subido al release por limite de tamaño.
+│   ├── Dashboard.png
+│   └──  Proyecto_final.pbix     #subido al release por limite de tamaño.
 ├── INFORME/
 │   └── Informe_analisis_musica_billboard.pdf
 └── README.md
@@ -66,7 +67,7 @@ Limpieza principal: eliminación de duplicados (filas exactas y `track_id` repet
 ## 📊 Dashboard
 
 Cuadro de mando en Power BI con la tasa de entrada por género, el perfil de audio, la duración y el ranking de canciones y artistas.
-
+Dashboard (/DASHBOARD/Dasboard.png)
 
 ## 📥 Descarga del proyecto completo
 
