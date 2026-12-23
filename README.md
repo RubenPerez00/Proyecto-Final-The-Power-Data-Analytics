@@ -28,8 +28,7 @@ El proyecto completo se descarga en un único zip desde la sección [Releases](h
 │   ├── 02_union_y_limpieza.ipynb
 │   └── 03_analisis_y_graficos.ipynb
 ├── DASHBOARD/
-│   ├── Proyecto_final.pbix
-|   └── capturas/                 # capturas del dashboard (el .pbix va en el zip de Releases)
+│    └──  Proyecto_final.pbix
 ├── INFORME/
 │   └── Informe_analisis_musica_billboard.pdf
 └── README.md
