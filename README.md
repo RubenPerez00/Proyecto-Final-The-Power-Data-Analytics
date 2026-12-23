@@ -15,9 +15,9 @@ Averiguar si el perfil de audio, el género y la duración de una canción se as
  
 No comparten identificador, así que el cruce se hace por **título y artista normalizados** (primero artista completo, después primer artista). Solo ~10 % de las canciones del Billboard (2.971 de 29.681) se encuentran en el muestreo de Spotify.
  
-## 🗂️ Estructura del repositorio
+## 🗂️ Estructura del proyecto
 
-Más abajo incluyo un release para descargar todo.
+El proyecto completo se descarga en un único zip desde la sección [Releases](https://github.com/RubenPerez00/Proyecto-Final-The-Power-Data-Analytics/releases/tag/v1.0). Al descomprimirlo, esta es la estructura:
  
 ```
 ├── CSV/
@@ -88,8 +88,8 @@ Ampliar el cruce con más fuentes, usar la popularidad en la fecha de entrada y 
 
 ## 🗃️ Fuentes de datos
 
-https://www.kaggle.com/datasets/dhruvildave/billboard-the-hot-100-songs
-https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset
+| Spotify Tracks Dataset (`dataset.csv`) | ~114.000 pistas con variables de audio, popularidad y género | [Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) |
+| Billboard Hot 100 (`charts.csv`) | Apariciones semanales en la lista (1958–2021) | [Kaggle](https://www.kaggle.com/datasets/dhruvildave/billboard-the-hot-100-songs) |
 
 ## 👤 Autor
  
